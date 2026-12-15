@@ -2,7 +2,6 @@
 import Site from '../layouts/Site.astro';
 import Torus from '../components/Torus.astro';
 import ProjectList from '../components/ProjectList.astro';
-import PixelComparison from '../components/PixelComparison.astro';
 import LifePlayground from '../components/LifePlayground.astro';
 import OpenSource from '../components/OpenSource.astro';
 import { getArticles, getProjects } from '../lib/content';
@@ -67,11 +66,10 @@ const latest = articles[0];
 
   <section id="projects" class="profile-section" aria-labelledby="projects-title">
     <div class="section-bar">
-      <h2 id="projects-title">Projects</h2>
+      <h2 id="projects-title">Selected projects</h2>
       <a href={basePath('projects/')}>Project index →</a>
     </div>
-    <ProjectList {projects} />
-    <PixelComparison heading="h3" />
+    <ProjectList projects={projects.filter(project => project.data.featured)} />
   </section>
 
   <OpenSource />

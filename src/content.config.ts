@@ -10,6 +10,7 @@ const projects = defineCollection({
     description: z.string(),
     technologies: z.array(z.string()).nonempty(),
     order: z.number(),
+    featured: z.boolean().default(false),
     status: z.string(),
     repository: z.url(),
     demo: z.url().optional(),

@@ -3,7 +3,7 @@ title: zmux
 seoTitle: zmux, a Rust and GPUI terminal emulator
 description: A native terminal emulator in Rust and GPUI that keeps tabs, split layouts, and running shell sessions together as you switch workspaces.
 technologies: [Rust, GPUI]
-order: 10
+order: 25
 status: Collaborative prototype
 repository: https://github.com/thinkter/zmux
 ---

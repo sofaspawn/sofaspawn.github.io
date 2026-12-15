@@ -1,6 +1,5 @@
 ---
-import { basePath, projectPath } from '../lib/site';
-const { heading: Heading = 'h2' } = Astro.props as { heading?: 'h2' | 'h3' };
+import { basePath } from '../lib/site';
 ---
 <article class="feature">
   <div class="comparison">
@@ -10,9 +9,8 @@ const { heading: Heading = 'h2' } = Astro.props as { heading?: 'h2' | 'h3' };
     <input type="range" value="55" min="0" max="100" aria-label="Percentage of pixelated image shown" />
   </div>
   <div class="feature-copy">
-    <Heading>{Heading === 'h3' ? 'pxlate demo' : 'Pixel-art comparison'}</Heading>
+    <h2>Pixel-art comparison</h2>
     <p>Use the slider to compare the original portrait with output from the Rust CLI.</p>
-    {Heading === 'h3' && <a class="text-link" href={projectPath('pxlate')}>Read the pxlate case study →</a>}
   </div>
 </article>
 <script>
